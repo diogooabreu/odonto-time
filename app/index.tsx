@@ -11,6 +11,6 @@ export default function index() {
 
 const styles = StyleSheet.create({
     title: {
-        
+
     }
 });
