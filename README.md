@@ -30,9 +30,9 @@ OdontoTime é um aplicativo móvel para gerenciar consultas em consultórios odo
 
 ### Sprint 1 – Setup e Autenticação (Semanas 1 e 2)
 
-- [ ] Criar projeto Expo com React Native
-- [ ] Configurar navegação (React Navigation)
-- [ ] Implementar telas de login e cadastro de usuários (pacientes, dentistas, administradores)
+- [x] Criar projeto Expo com React Native
+- [x] Configurar navegação (React Navigation)
+- [x] Implementar telas de login e cadastro de usuários (pacientes, dentistas, administradores)
 - [ ] Validar entradas básicas e navegação entre telas
 
 ### Sprint 2 – Agendamento de Consultas (Semana 3)
