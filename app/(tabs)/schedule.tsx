@@ -1,10 +1,10 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 
-export default function Hello() {
+export default function schedule() {
   return (
     <View>
-      <Text>Hello</Text>
+      <Text>schedule</Text>
     </View>
   )
 }
