@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { Text, View, StyleSheet } from "react-native";
-import { Link } from "expo-router";
 
 import ScreenContainer from "@/components/ScreenContainer";
 import Btn from "@/components/Btn";
 import Input from "@/components/Input";
+import AuthLink from "@/components/AuthLink";
 
 export default function joinScreen() {
     const [name, setName] = useState("");
@@ -36,12 +36,8 @@ export default function joinScreen() {
 
                 <Btn title="SignUp" />
 
-                <View style={styles.linkWrapper}>
-                    <Text style={styles.text}>Already have an account? </Text>
-                    <Link href="/" style={styles.link}>
-                        LogIn
-                    </Link>
-                </View>
+                <AuthLink text="Already have an account? " linkText="Login" href="/" />
+
 
                 <Text style={styles.help}>Need Help?</Text>
             </View>

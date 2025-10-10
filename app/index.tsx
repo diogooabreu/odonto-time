@@ -1,10 +1,10 @@
 import { View, Text, StyleSheet} from 'react-native'
 import { useState } from 'react'
-import { Link } from 'expo-router';
 
 import Btn from '@/components/Btn';
 import Input from '@/components/Input';
 import ScreenContainer from '@/components/ScreenContainer';
+import AuthLink from '@/components/AuthLink';
 
 export default function LoginScreen() {
   const [email, setEmail] = useState("");
@@ -29,12 +29,7 @@ export default function LoginScreen() {
 
         <Btn title='LogIn' />
         
-        <View style={styles.linkWrapper}>
-          <Text style={styles.text}>Don't have an acount?</Text>
-          <Link href="/join" style={styles.link}>
-            SignUp
-          </Link>
-        </View>
+        <AuthLink text="Don't have an account? " linkText="Sign Up" href="/join" />
 
         <Text style={styles.help}>Need Help?</Text>
 
