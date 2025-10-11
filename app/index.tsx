@@ -1,5 +1,6 @@
 import { View, Text, StyleSheet} from 'react-native'
 import { useState } from 'react'
+import { useRouter } from 'expo-router';
 
 import Btn from '@/components/Btn';
 import Input from '@/components/Input';
@@ -9,6 +10,11 @@ import AuthLink from '@/components/AuthLink';
 export default function LoginScreen() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const router = useRouter();
+
+  const redirectHome = () => {
+    router.replace("/(tabs)/home");
+  }
 
   return (
     <ScreenContainer>
@@ -27,7 +33,7 @@ export default function LoginScreen() {
           secureTextEntry
         />
 
-        <Btn title='LogIn' />
+        <Btn title='LogIn' onPress={redirectHome} />
         
         <AuthLink text="Don't have an account? " linkText="Sign Up" href="/join" />
 
