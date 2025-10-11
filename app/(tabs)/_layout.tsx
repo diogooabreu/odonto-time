@@ -22,7 +22,7 @@ export default function TabLayout() {
         <Tabs.Screen
             name="home"
             options={{
-                title: 'Início',
+                title: 'Home',
                 tabBarIcon: ({ color, size }) => (
                 <Ionicons name="home-outline" color={color} size={size} />
                 ),
@@ -31,7 +31,7 @@ export default function TabLayout() {
         <Tabs.Screen
             name="schedule"
             options={{
-                title: 'Agendar',
+                title: 'Schedule',
                 tabBarIcon: ({ color, size }) => (
                 <Ionicons name="calendar-outline" color={color} size={size} />
             ),
@@ -40,7 +40,7 @@ export default function TabLayout() {
         <Tabs.Screen
             name="history"
             options={{
-                title: 'Histórico',
+                title: 'History',
                 tabBarIcon: ({ color, size }) => (
                 <Ionicons name="time-outline" color={color} size={size} />
             ),
@@ -49,7 +49,7 @@ export default function TabLayout() {
         <Tabs.Screen
             name="profile"
             options={{
-                title: 'Perfil',
+                title: 'Profile',
                 tabBarIcon: ({ color, size }) => (
                 <Ionicons name="person-outline" color={color} size={size} />
             ),
