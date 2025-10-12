@@ -11,7 +11,7 @@ type Appointment = {
 export default function AppointmentCard({ date, dentist, procedure, price }: Appointment) {
   return (
     <View style={styles.card}>
-      <Text style={styles.title}>Próxima consulta</Text>
+      <Text style={styles.title}>Apointment</Text>
       <Text style={styles.item}>🗓 {date}</Text>
       <Text style={styles.item}>👨‍⚕️ {dentist}</Text>
       <Text style={styles.item}>💉 {procedure}</Text>

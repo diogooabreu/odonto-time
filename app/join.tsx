@@ -5,12 +5,18 @@ import ScreenContainer from "@/components/ScreenContainer";
 import Btn from "@/components/Btn";
 import Input from "@/components/Input";
 import AuthLink from "@/components/AuthLink";
+import { useRouter } from "expo-router";
 
 export default function joinScreen() {
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
-
+    const router = useRouter();
+    
+    const fakeLogin = () => {
+      router.replace("/(tabs)/home")
+    }
+  
     return (
         <ScreenContainer>
             <View style={styles.wrapper}>
@@ -34,7 +40,7 @@ export default function joinScreen() {
                     secureTextEntry
                 />
 
-                <Btn title="SignUp" />
+                <Btn title="SignUp" onPress={fakeLogin}/>
 
                 <AuthLink text="Already have an account? " linkText="Login" href="/" />
 

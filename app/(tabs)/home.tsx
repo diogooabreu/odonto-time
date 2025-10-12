@@ -11,7 +11,7 @@ export default function HomeScreen() {
   return (
     <ScreenContainer>
       <ScrollView contentContainerStyle={styles.container}>
-        <Text style={styles.title}>Bem-vindo(a) de volta!</Text>
+        <Text style={styles.title}>Wellcome bacl</Text>
         <AppointmentCard {...nextAppointment} />
       </ScrollView>
     </ScreenContainer>

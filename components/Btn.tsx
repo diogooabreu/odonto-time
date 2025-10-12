@@ -3,13 +3,13 @@ import React from 'react'
 
 type BtnProps = {
     title: string;
-   // onPress: () => void;
+    onPress: () => void;
 }
 
-export default function Btn({title}: BtnProps) {
+export default function Btn({title, onPress}: BtnProps) {
     return (
         <TouchableOpacity
-            //onPress={onPress}
+            onPress={onPress}
             style={styles.btn}
         >
             <Text style={styles.textBtn}>{title}</Text>
